@@ -1,0 +1,203 @@
+{
+  "lockfile": "./pnpm-lock.yaml",
+  "format": "pnpm-lock.yaml",
+  "weights": {
+    "major": 30,
+    "minor": 3,
+    "patch": 1
+  },
+  "total": 214,
+  "lag": {
+    "major": 2,
+    "minor": 17,
+    "patch": 103
+  },
+  "packages": 13,
+  "outdated": 13,
+  "errors": 0,
+  "libyear": 8.191471436357645,
+  "rows": [
+    {
+      "name": "vitest",
+      "package": "vitest",
+      "kind": "dev",
+      "current": "4.1.11",
+      "latest": "5.1.2",
+      "lag": {
+        "major": 1,
+        "minor": 1,
+        "patch": 8
+      },
+      "score": 41,
+      "libyear": 0.27075259208558317
+    },
+    {
+      "name": "@biomejs/biome",
+      "package": "@biomejs/biome",
+      "kind": "dev",
+      "current": "2.4.9",
+      "latest": "2.6.11",
+      "lag": {
+        "major": 0,
+        "minor": 2,
+        "patch": 33
+      },
+      "score": 39,
+      "libyear": 0.717540212183436
+    },
+    {
+      "name": "@testing-library/jest-dom",
+      "package": "@testing-library/jest-dom",
+      "kind": "dev",
+      "current": "7.0.1",
+      "latest": "8.0.0",
+      "lag": {
+        "major": 1,
+        "minor": 0,
+        "patch": 0
+      },
+      "score": 30,
+      "libyear": 0.2769126929804548
+    },
+    {
+      "name": "vite",
+      "package": "vite",
+      "kind": "dev",
+      "current": "8.1.7",
+      "latest": "8.4.4",
+      "lag": {
+        "major": 0,
+        "minor": 3,
+        "patch": 16
+      },
+      "score": 25,
+      "libyear": 0.09861982533525997
+    },
+    {
+      "name": "@vitejs/plugin-react",
+      "package": "@vitejs/plugin-react",
+      "kind": "dev",
+      "current": "6.0.1",
+      "latest": "6.3.1",
+      "lag": {
+        "major": 0,
+        "minor": 3,
+        "patch": 8
+      },
+      "score": 17,
+      "libyear": 0.7224502813902198
+    },
+    {
+      "name": "@testing-library/user-event",
+      "package": "@testing-library/user-event",
+      "kind": "dev",
+      "current": "14.6.1",
+      "latest": "14.6.15",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 13
+      },
+      "score": 13,
+      "libyear": 1.8827408294673866
+    },
+    {
+      "name": "@types/react",
+      "package": "@types/react",
+      "kind": "dev",
+      "current": "19.2.14",
+      "latest": "19.3.4",
+      "lag": {
+        "major": 0,
+        "minor": 1,
+        "patch": 8
+      },
+      "score": 11,
+      "libyear": 0.8383479098537278
+    },
+    {
+      "name": "jsdom",
+      "package": "jsdom",
+      "kind": "dev",
+      "current": "31.0.1",
+      "latest": "31.3.0",
+      "lag": {
+        "major": 0,
+        "minor": 3,
+        "patch": 0
+      },
+      "score": 9,
+      "libyear": 0.08246035820214465
+    },
+    {
+      "name": "react",
+      "package": "react",
+      "kind": "prod",
+      "current": "19.2.4",
+      "latest": "19.3.1",
+      "lag": {
+        "major": 0,
+        "minor": 1,
+        "patch": 6
+      },
+      "score": 9,
+      "libyear": 0.7143966904961088
+    },
+    {
+      "name": "react-dom",
+      "package": "react-dom",
+      "kind": "prod",
+      "current": "19.2.4",
+      "latest": "19.3.1",
+      "lag": {
+        "major": 0,
+        "minor": 1,
+        "patch": 6
+      },
+      "score": 9,
+      "libyear": 0.7144000494334171
+    },
+    {
+      "name": "@types/react-dom",
+      "package": "@types/react-dom",
+      "kind": "dev",
+      "current": "19.2.3",
+      "latest": "19.3.0",
+      "lag": {
+        "major": 0,
+        "minor": 1,
+        "patch": 4
+      },
+      "score": 7,
+      "libyear": 0.8256335082515781
+    },
+    {
+      "name": "typescript",
+      "package": "typescript",
+      "kind": "dev",
+      "current": "7.0.2",
+      "latest": "7.1.2",
+      "lag": {
+        "major": 0,
+        "minor": 1,
+        "patch": 0
+      },
+      "score": 3,
+      "libyear": 0.4441246799503131
+    },
+    {
+      "name": "@testing-library/react",
+      "package": "@testing-library/react",
+      "kind": "dev",
+      "current": "16.3.2",
+      "latest": "16.3.3",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 1
+      },
+      "score": 1,
+      "libyear": 0.6030918067280148
+    }
+  ]
+}
